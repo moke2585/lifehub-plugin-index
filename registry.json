@@ -2,22 +2,22 @@
   "schema": 1,
   "plugins": [
     {
-      "pluginId": "com.lifehub.plugin.ledger",
-      "sha256": "c4bd9bdf6ef678b68d03170bc76c257d731211bd8abc7c129f17a5cfb1bb45ae",
-      "minHostVersion": 1,
+      "sha256": "9b421bfcfdf66cf6505a0e9b8c38d0ad95c42fab81efb54f390d7cb17e9e7252",
+      "name": "记账",
+      "signerSha256": "215d2a649a4175061a2d26300c9d73a4e30e1a6ead20e7ffde41f773db47bcaa",
+      "version": "1.8.1",
+      "sizeBytes": 1028432,
+      "applicationId": "com.lifehub.plugin.ledger",
       "pluginSdkVersion": 1,
       "capabilities": [
         "ui.action",
         "storage.private"
       ],
-      "name": "记账",
-      "versionCode": 2,
+      "pluginId": "com.lifehub.plugin.ledger",
+      "url": "https://github.com/moke2585/lifehub-plugin-ledger/releases/download/v1.8.1/ledger-apk-release.apk",
+      "minHostVersion": 1,
+      "versionCode": 3,
       "repo": "https://github.com/moke2585/lifehub-plugin-ledger",
-      "url": "https://github.com/moke2585/lifehub-plugin-ledger/releases/download/v1.8.0/ledger-apk-release.apk",
-      "version": "1.8.0",
-      "sizeBytes": 1019500,
-      "applicationId": "com.lifehub.plugin.ledger",
-      "signerSha256": "215d2a649a4175061a2d26300c9d73a4e30e1a6ead20e7ffde41f773db47bcaa",
       "artifactType": "apk"
     },
     {
@@ -59,5 +59,5 @@
       "artifactType": "apk"
     }
   ],
-  "generatedAt": "2026-12-01T11:55:47Z"
+  "generatedAt": "2026-12-02T14:59:06Z"
 }
