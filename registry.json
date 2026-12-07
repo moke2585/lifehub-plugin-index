@@ -2,42 +2,42 @@
   "schema": 1,
   "plugins": [
     {
-      "sha256": "9b421bfcfdf66cf6505a0e9b8c38d0ad95c42fab81efb54f390d7cb17e9e7252",
-      "name": "记账",
-      "signerSha256": "215d2a649a4175061a2d26300c9d73a4e30e1a6ead20e7ffde41f773db47bcaa",
-      "version": "1.8.1",
-      "sizeBytes": 1028432,
-      "applicationId": "com.lifehub.plugin.ledger",
-      "pluginSdkVersion": 1,
       "capabilities": [
         "ui.action",
         "storage.private"
       ],
+      "version": "1.9.0",
       "pluginId": "com.lifehub.plugin.ledger",
-      "url": "https://github.com/moke2585/lifehub-plugin-ledger/releases/download/v1.8.1/ledger-apk-release.apk",
-      "minHostVersion": 1,
-      "versionCode": 3,
+      "sha256": "0932591a9168e456a33919f6457a8c88f4590228d8fc701d3fedfe4ca138a4a0",
+      "applicationId": "com.lifehub.plugin.ledger",
+      "artifactType": "apk",
       "repo": "https://github.com/moke2585/lifehub-plugin-ledger",
-      "artifactType": "apk"
+      "pluginSdkVersion": 1,
+      "minHostVersion": 1,
+      "versionCode": 5,
+      "name": "记账",
+      "url": "https://github.com/moke2585/lifehub-plugin-ledger/releases/download/v1.9.0/ledger-apk-release.apk",
+      "signerSha256": "215d2a649a4175061a2d26300c9d73a4e30e1a6ead20e7ffde41f773db47bcaa",
+      "sizeBytes": 1079576
     },
     {
-      "url": "https://github.com/moke2585/lifehub-plugin-memo/releases/download/v1.1.0/memo-apk-release.apk",
-      "repo": "https://github.com/moke2585/lifehub-plugin-memo",
-      "signerSha256": "215d2a649a4175061a2d26300c9d73a4e30e1a6ead20e7ffde41f773db47bcaa",
-      "pluginSdkVersion": 1,
-      "version": "1.1.0",
-      "versionCode": 1,
-      "pluginId": "com.lifehub.plugin.memo",
-      "sizeBytes": 980749,
-      "minHostVersion": 1,
-      "sha256": "bd3b537b297a58ca3926bcba9985fd32631d0b3886b6e583ed78ec405070a1ab",
-      "name": "任务清单",
       "capabilities": [
         "ui.action",
         "storage.private"
       ],
+      "version": "1.2.0",
+      "pluginId": "com.lifehub.plugin.memo",
+      "sha256": "e023f3fbf205f53e77edc21c40dc080c93afbf15dd374a1a04e0bae2acbe1069",
       "applicationId": "com.lifehub.plugin.memo",
-      "artifactType": "apk"
+      "artifactType": "apk",
+      "repo": "https://github.com/moke2585/lifehub-plugin-memo",
+      "pluginSdkVersion": 1,
+      "minHostVersion": 1,
+      "versionCode": 3,
+      "name": "任务清单",
+      "url": "https://github.com/moke2585/lifehub-plugin-memo/releases/download/v1.2.0/memo-apk-release.apk",
+      "signerSha256": "215d2a649a4175061a2d26300c9d73a4e30e1a6ead20e7ffde41f773db47bcaa",
+      "sizeBytes": 1045064
     },
     {
       "pluginId": "com.lifehub.plugin.travel",
@@ -59,5 +59,5 @@
       "artifactType": "apk"
     }
   ],
-  "generatedAt": "2026-12-02T14:59:06Z"
+  "generatedAt": "2026-12-07T08:24:49Z"
 }
