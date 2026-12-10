@@ -41,23 +41,23 @@
       "pluginSdkVersion": 1
     },
     {
-      "url": "https://github.com/moke2585/lifehub-plugin-memo/releases/download/v1.2.2/memo-apk-release.apk",
+      "minHostVersion": 1,
+      "name": "任务清单",
+      "repo": "https://github.com/moke2585/lifehub-plugin-memo",
+      "versionCode": 6,
+      "url": "https://github.com/moke2585/lifehub-plugin-memo/releases/download/v1.2.3/memo-apk-release.apk",
+      "pluginId": "com.lifehub.plugin.memo",
+      "version": "1.2.3",
+      "signerSha256": "215d2a649a4175061a2d26300c9d73a4e30e1a6ead20e7ffde41f773db47bcaa",
+      "artifactType": "apk",
+      "sha256": "0ad26427841b45eff3feeda2fc9ab85b40a6f8935cf4e1ed0c33592449f5f650",
+      "pluginSdkVersion": 1,
+      "sizeBytes": 1084786,
       "capabilities": [
         "ui.action",
         "storage.private"
       ],
-      "name": "任务清单",
-      "sha256": "22092bd995532ac66ff6b2809edd39f03fb4b6f55bd2f0b5bb5b83f409c10991",
-      "applicationId": "com.lifehub.plugin.memo",
-      "version": "1.2.2",
-      "pluginSdkVersion": 1,
-      "repo": "https://github.com/moke2585/lifehub-plugin-memo",
-      "signerSha256": "215d2a649a4175061a2d26300c9d73a4e30e1a6ead20e7ffde41f773db47bcaa",
-      "pluginId": "com.lifehub.plugin.memo",
-      "versionCode": 5,
-      "minHostVersion": 1,
-      "artifactType": "apk",
-      "sizeBytes": 1072694
+      "applicationId": "com.lifehub.plugin.memo"
     },
     {
       "pluginId": "com.lifehub.plugin.travel",
@@ -79,5 +79,5 @@
       "artifactType": "apk"
     }
   ],
-  "generatedAt": "2026-12-10T14:29:16Z"
+  "generatedAt": "2026-12-10T17:56:36Z"
 }
