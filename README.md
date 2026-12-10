@@ -20,14 +20,7 @@ lifehub-plugin-index/
 └── .github/registry-pr-body.md
 ```
 
-`registry.json` 当前为空索引，并由 `registry.sig` 签名：
-
-```json
-{
-  "schema": 1,
-  "plugins": []
-}
-```
+`registry.json` 由 `registry.sig` 签名；当前条目见文末「当前状态」，结构示例见下文。
 
 ## 索引结构（schema v1）
 
@@ -114,7 +107,7 @@ java scripts/IndexSignatureTool.java verify --registry registry.json --signature
 
 ## 上架流程
 
-1. 插件仓库打 `v*` 标签。任务清单插件由 `lifehub-plugin-memo` 的 Release 工作流构建签名 APK，并上传 APK、`.sha256` 与 `plugin-release.json`。
+1. 插件仓库打 `v*` 标签，由该仓库的 Release 工作流构建签名 APK，并上传 APK、`.sha256` 与 `plugin-release.json`。
 2. `scan.yml` 定时或手动运行：读取最新 Release，下载 APK 并复核 SHA-256、包名、versionCode、versionName 与证书指纹，检查签名者连续性，生成 `registry.json` 变更并开 PR。
 3. 维护者按 [PR 模板](.github/registry-pr-body.md) 审核：来源、哈希、签名者、能力、版本与隐私/许可证。
 4. 合并后 `sign.yml` 在 GitHub Environment `index-signing` 等待审批，通过后签名并提交 `registry.sig`。
@@ -124,12 +117,12 @@ java scripts/IndexSignatureTool.java verify --registry registry.json --signature
 
 ## CI 与 Secrets
 
-- 任务清单仓库：`LIFEHUB_KEYSTORE_BASE64`、`LIFEHUB_RELEASE_STORE_PASSWORD`、`LIFEHUB_RELEASE_KEY_ALIAS`、`LIFEHUB_RELEASE_KEY_PASSWORD`。
+- 各插件仓库（ledger、memo、travel、lunasprout）：`LIFEHUB_KEYSTORE_BASE64`、`LIFEHUB_RELEASE_STORE_PASSWORD`、`LIFEHUB_RELEASE_KEY_ALIAS`、`LIFEHUB_RELEASE_KEY_PASSWORD`。
 - 本仓库 Environment `index-signing`（需配置 required reviewers）：
   - `INDEX_EC_P256_PRIVATE_KEY_B64`：私钥 PEM 的 Base64；
   - `INDEX_KEY_ID`：`index-2026-11`。
 - 公钥 `keys/index-2026-11.pem` 必须与 App `app/src/main/assets/market/keys/index-2026-11.pem` 一致。
-- 插件仓库为私有时，扫描与 memo 构建需要只读 Token。
+- 插件仓库为私有时，扫描与插件 Release 构建需要只读 Token（`LIFEHUB_PLUGIN_REPOS_TOKEN`）。
 
 ## 校验
 
@@ -142,5 +135,5 @@ java scripts/IndexSignatureTool.java verify --registry registry.json --signature
 
 ## 当前状态
 
-- 索引为空并已签名；任务清单 APK 首次 `v1.1.0` 发布后由扫描工作流生成第一条记录。
-- 记账、旅迹依赖 Kotlin action handler，继续以宿主内置声明式插件分发，不进入索引。
+- `registry.json` 现有三条记录：记账 1.9.2、任务清单 1.2.2、旅迹 3.0.0，并已由 `registry.sig` 签名。
+- 月芽（LunaSprout）已加入扫描列表，需插件仓库首次 `v*` Release 后才会生成条目。
