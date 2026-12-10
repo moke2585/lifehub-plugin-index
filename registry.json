@@ -22,6 +22,25 @@
       "sizeBytes": 1147215
     },
     {
+      "capabilities": [
+        "ui.action",
+        "storage.private"
+      ],
+      "signerSha256": "215d2a649a4175061a2d26300c9d73a4e30e1a6ead20e7ffde41f773db47bcaa",
+      "applicationId": "com.lifehub.plugin.lunasprout",
+      "sha256": "c473b26706836a0d2c0726151406374500d94c5d8fdeec08e44ecbb9b8f808f8",
+      "repo": "https://github.com/moke2585/lifehub-plugin-lunasprout",
+      "minHostVersion": 1,
+      "sizeBytes": 1074001,
+      "artifactType": "apk",
+      "versionCode": 1,
+      "pluginId": "com.lifehub.plugin.lunasprout",
+      "url": "https://github.com/moke2585/lifehub-plugin-lunasprout/releases/download/v1.0.0/lunasprout-apk-release.apk",
+      "name": "月芽",
+      "version": "1.0.0",
+      "pluginSdkVersion": 1
+    },
+    {
       "url": "https://github.com/moke2585/lifehub-plugin-memo/releases/download/v1.2.2/memo-apk-release.apk",
       "capabilities": [
         "ui.action",
@@ -60,5 +79,5 @@
       "artifactType": "apk"
     }
   ],
-  "generatedAt": "2026-12-10T05:26:35Z"
+  "generatedAt": "2026-12-10T14:29:16Z"
 }
