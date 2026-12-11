@@ -135,5 +135,4 @@ java scripts/IndexSignatureTool.java verify --registry registry.json --signature
 
 ## 当前状态
 
-- `registry.json` 现有三条记录：记账 1.9.2、任务清单 1.2.2、旅迹 3.0.0，并已由 `registry.sig` 签名。
-- 月芽（LunaSprout）已加入扫描列表，需插件仓库首次 `v*` Release 后才会生成条目。
+- `registry.json` 现有四条记录：记账 1.9.2、任务清单 1.2.3、旅迹 3.0.0、月芽 1.0.0，并已由 `registry.sig` 签名。
