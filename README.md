@@ -135,4 +135,4 @@ java scripts/IndexSignatureTool.java verify --registry registry.json --signature
 
 ## 当前状态
 
-- `registry.json` 现有四条记录：记账 1.9.3、任务清单 1.2.4、旅迹 3.0.0、月芽 1.1.0，并已由 `registry.sig` 签名。
+- `registry.json` 现有四条记录：记账 1.9.3、任务清单 1.2.4、旅迹 3.0.1、月芽 1.1.0，并已由 `registry.sig` 签名。
