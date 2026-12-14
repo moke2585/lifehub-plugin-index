@@ -62,24 +62,24 @@
       "pluginSdkVersion": 1
     },
     {
-      "pluginId": "com.lifehub.plugin.travel",
-      "sha256": "fc9bdcccf475fb888963a0a75374a155eab43c6aa8f990a0ba1b30875f8df3ce",
+      "name": "旅迹",
+      "repo": "https://github.com/moke2585/lifehub-plugin-travel",
+      "sha256": "a59a1c513a59f9b0ecfbc5b0b2c770ac2704fa7e5677a30f96f1a38a1da16f59",
+      "signerSha256": "215d2a649a4175061a2d26300c9d73a4e30e1a6ead20e7ffde41f773db47bcaa",
       "minHostVersion": 1,
-      "pluginSdkVersion": 1,
       "capabilities": [
         "ui.action",
         "storage.private"
       ],
-      "name": "旅迹",
-      "versionCode": 1,
-      "repo": "https://github.com/moke2585/lifehub-plugin-travel",
-      "url": "https://github.com/moke2585/lifehub-plugin-travel/releases/download/v3.0.0/travel-apk-release.apk",
-      "version": "3.0.0",
-      "sizeBytes": 4468515,
+      "version": "3.0.1",
+      "sizeBytes": 4559655,
+      "versionCode": 2,
+      "url": "https://github.com/moke2585/lifehub-plugin-travel/releases/download/v3.0.1/travel-apk-release.apk",
       "applicationId": "com.lifehub.plugin.travel",
-      "signerSha256": "215d2a649a4175061a2d26300c9d73a4e30e1a6ead20e7ffde41f773db47bcaa",
-      "artifactType": "apk"
+      "pluginSdkVersion": 1,
+      "artifactType": "apk",
+      "pluginId": "com.lifehub.plugin.travel"
     }
   ],
-  "generatedAt": "2026-12-12T05:16:52Z"
+  "generatedAt": "2026-12-14T09:24:05Z"
 }
