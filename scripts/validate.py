@@ -119,6 +119,12 @@ def validate_plugin(index: int, plugin: object, seen: set[str]) -> list[str]:
     if artifact_type == "apk":
         if "applicationId" not in plugin:
             errors.append(f"{prefix}.applicationId 在 APK 条目中必填")
+        elif (
+            isinstance(plugin["applicationId"], str)
+            and PLUGIN_ID.fullmatch(plugin["applicationId"])
+            and plugin["applicationId"] != plugin_id
+        ):
+            errors.append(f"{prefix}.applicationId 必须等于 pluginId")
         if "versionCode" not in plugin:
             errors.append(f"{prefix}.versionCode 在 APK 条目中必填")
     elif artifact_type == "lhplugin":
