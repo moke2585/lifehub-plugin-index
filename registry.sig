@@ -2,7 +2,7 @@
   "schema": 1,
   "algorithm": "ECDSA_P256_SHA256",
   "keyId": "index-2026-11",
-  "registrySha256": "43270d324a2198068b51bda0fcd70b586be063bdc7449f4684239247cc511ca8",
-  "signature": "MEYCIQDflczpo7poAVk3kTIRiZE9+7GpdUzoQ40RKUGigqp6HQIhAMX/ayvgfHWRGDRDMjwMoOka2NEQipuattRyzmtTcnFJ",
-  "signedAt": "2026-12-14T09:25:07.130226431Z"
+  "registrySha256": "e85bdf729f5c69a4038f7aa42ba3757f6f3ea82da637c6ecb4b0c9ba42297546",
+  "signature": "MEUCIQCWbg6bpApNQpYh7LrNQMcNkAm+nJY3VVGUzqUhZO3/uAIgd+ajyCLkoJyrpVTtXjnuj5p1WzQtLVfZT0uGQZD/n7c=",
+  "signedAt": "2026-12-20T03:29:27.556130955Z"
 }
