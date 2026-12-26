@@ -1,15 +1,19 @@
 {
   "schema": 1,
+  "generatedAt": "2026-12-26T09:25:54Z",
   "plugins": [
     {
-      "versionCode": 11,
-      "url": "https://github.com/moke2585/lifehub-plugin-ledger/releases/download/v1.11.1/ledger-apk-release.apk",
       "pluginId": "com.lifehub.plugin.ledger",
-      "sizeBytes": 2683596,
-      "version": "1.11.1",
-      "applicationId": "com.lifehub.plugin.ledger",
-      "minHostVersion": 16,
       "name": "记账",
+      "version": "1.12.0",
+      "artifactType": "apk",
+      "applicationId": "com.lifehub.plugin.ledger",
+      "versionCode": 12,
+      "url": "https://github.com/moke2585/lifehub-plugin-ledger/releases/download/v1.12.0/ledger-apk-release.apk",
+      "sha256": "1fac5dc0589ac9e2cb8a66a7275fa5e91edf34a4fd419445c0d3e918e188ed31",
+      "signerSha256": "215d2a649a4175061a2d26300c9d73a4e30e1a6ead20e7ffde41f773db47bcaa",
+      "minHostVersion": 17,
+      "pluginSdkVersion": 1,
       "capabilities": [
         "ui.action",
         "storage.private",
@@ -17,70 +21,87 @@
         "notification.schedule"
       ],
       "repo": "https://github.com/moke2585/lifehub-plugin-ledger",
-      "signerSha256": "215d2a649a4175061a2d26300c9d73a4e30e1a6ead20e7ffde41f773db47bcaa",
-      "pluginSdkVersion": 1,
-      "artifactType": "apk",
-      "sha256": "c167ae59dd5f5605f40ef3068358134f71ebda7880ad85b1287e5a09744e996b"
+      "sizeBytes": 2718071
     },
     {
-      "versionCode": 4,
-      "url": "https://github.com/moke2585/lifehub-plugin-lunasprout/releases/download/v1.2.1/lunasprout-apk-release.apk",
       "pluginId": "com.lifehub.plugin.lunasprout",
-      "sizeBytes": 1407609,
-      "version": "1.2.1",
-      "applicationId": "com.lifehub.plugin.lunasprout",
-      "minHostVersion": 12,
       "name": "月芽",
+      "version": "1.3.0",
+      "artifactType": "apk",
+      "applicationId": "com.lifehub.plugin.lunasprout",
+      "versionCode": 5,
+      "url": "https://github.com/moke2585/lifehub-plugin-lunasprout/releases/download/v1.3.0/lunasprout-apk-release.apk",
+      "sha256": "1ed735062347108cdf48bf458746732bd23c001c50c9d3f1d5872130d81a3b48",
+      "signerSha256": "215d2a649a4175061a2d26300c9d73a4e30e1a6ead20e7ffde41f773db47bcaa",
+      "minHostVersion": 12,
+      "pluginSdkVersion": 1,
       "capabilities": [
         "ui.action",
         "storage.private",
         "notification.schedule"
       ],
       "repo": "https://github.com/moke2585/lifehub-plugin-lunasprout",
-      "signerSha256": "215d2a649a4175061a2d26300c9d73a4e30e1a6ead20e7ffde41f773db47bcaa",
-      "pluginSdkVersion": 1,
-      "artifactType": "apk",
-      "sha256": "12e80b86dc4b341ea2829040f98c9210f258bba05613b256373ca71b9dc07dde"
+      "sizeBytes": 1405074
     },
     {
-      "versionCode": 9,
-      "url": "https://github.com/moke2585/lifehub-plugin-memo/releases/download/v1.3.1/memo-apk-release.apk",
       "pluginId": "com.lifehub.plugin.memo",
-      "sizeBytes": 1422294,
-      "version": "1.3.1",
-      "applicationId": "com.lifehub.plugin.memo",
-      "minHostVersion": 12,
       "name": "任务清单",
+      "version": "1.4.0",
+      "artifactType": "apk",
+      "applicationId": "com.lifehub.plugin.memo",
+      "versionCode": 10,
+      "url": "https://github.com/moke2585/lifehub-plugin-memo/releases/download/v1.4.0/memo-apk-release.apk",
+      "sha256": "45a26f938aa872396bb2e83e93d428fdac918ddc3c55565b58f41a6db0142ea0",
+      "signerSha256": "215d2a649a4175061a2d26300c9d73a4e30e1a6ead20e7ffde41f773db47bcaa",
+      "minHostVersion": 12,
+      "pluginSdkVersion": 1,
       "capabilities": [
         "ui.action",
         "storage.private",
         "notification.schedule"
       ],
       "repo": "https://github.com/moke2585/lifehub-plugin-memo",
-      "signerSha256": "215d2a649a4175061a2d26300c9d73a4e30e1a6ead20e7ffde41f773db47bcaa",
-      "pluginSdkVersion": 1,
-      "artifactType": "apk",
-      "sha256": "a33e05f71a375d5e91c4789510bcc012dbe326abc50131e67bfc79e580334d27"
+      "sizeBytes": 1416193
     },
     {
+      "pluginId": "com.lifehub.plugin.playfun",
+      "name": "玩趣",
+      "version": "1.2.0",
+      "artifactType": "apk",
+      "applicationId": "com.lifehub.plugin.playfun",
+      "versionCode": 3,
+      "url": "https://github.com/moke2585/lifehub-plugin-playfun/releases/download/v1.2.0/playfun-apk-release.apk",
+      "sha256": "4ccd878eb281ab0446ed9882a406ea0cf2281609caf43cf56806b8ce97c89c0b",
+      "signerSha256": "215d2a649a4175061a2d26300c9d73a4e30e1a6ead20e7ffde41f773db47bcaa",
+      "minHostVersion": 17,
+      "pluginSdkVersion": 1,
+      "capabilities": [
+        "ui.action",
+        "storage.private",
+        "device.scan",
+        "network.lan"
+      ],
+      "repo": "https://github.com/moke2585/lifehub-plugin-playfun",
+      "sizeBytes": 3018715
+    },
+    {
+      "pluginId": "com.lifehub.plugin.travel",
+      "name": "旅迹",
+      "version": "3.1.1",
+      "artifactType": "apk",
+      "applicationId": "com.lifehub.plugin.travel",
       "versionCode": 4,
       "url": "https://github.com/moke2585/lifehub-plugin-travel/releases/download/v3.1.1/travel-apk-release.apk",
-      "pluginId": "com.lifehub.plugin.travel",
-      "sizeBytes": 1886525,
-      "version": "3.1.1",
-      "applicationId": "com.lifehub.plugin.travel",
+      "sha256": "459cff59e0a336164fdd3e88f8ac6b1b3deea03f4a5424696d3cf833d3f246bf",
+      "signerSha256": "215d2a649a4175061a2d26300c9d73a4e30e1a6ead20e7ffde41f773db47bcaa",
       "minHostVersion": 1,
-      "name": "旅迹",
+      "pluginSdkVersion": 1,
       "capabilities": [
         "ui.action",
         "storage.private"
       ],
       "repo": "https://github.com/moke2585/lifehub-plugin-travel",
-      "signerSha256": "215d2a649a4175061a2d26300c9d73a4e30e1a6ead20e7ffde41f773db47bcaa",
-      "pluginSdkVersion": 1,
-      "artifactType": "apk",
-      "sha256": "459cff59e0a336164fdd3e88f8ac6b1b3deea03f4a5424696d3cf833d3f246bf"
+      "sizeBytes": 1886525
     }
-  ],
-  "generatedAt": "2026-12-23T07:30:05Z"
+  ]
 }
